@@ -34,3 +34,4 @@ The solution contains the main `ShopProjectConsol` project and its related class
 ## Purpose
 
 This project was created as a practice project to review C# programming concepts and apply object-oriented design principles.
+This repository is also used to practice Git and GitHub workflows
